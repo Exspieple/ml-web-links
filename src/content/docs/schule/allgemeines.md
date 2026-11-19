@@ -10,6 +10,7 @@ hero:
 - [Notenapp](https://www.notenapp.com/): Notenmanager, Stundenplan, Hausaufgabenheft (Android/iOS)
 - [Notan](https://tienisto.com/notan): Notenmanager (Android/iOS)
 - [Berechnung Notenschlüssel](https://www.lehrerfreund.de/schule/1s/notenschluesselrechner/3608): Noten- und Punktesystem
+- [Abiturnotenrechner](https://www.abi-rechner.com/bundeslander/) (Online, Excel) Halbjahresend- und Abiturprüfungsnoten, Automatische Einbringung
 
 ## Digitale Heftführung
 - [GoodNotes](https://www.goodnotes.com/) (kostenpflichtig; Android/iOS/Win)
@@ -26,6 +27,10 @@ hero:
 - [Fächerplaner Oberstufe](https://www.faecherplaner.bayern.de/) (Konfiguration als Lesezeichen speicherbar)
 - [Rechtliche Grundlagen](https://www.km.bayern.de/recht/rechtliche-grundlagen): BaySchO, BGO (Linksammlung)
 - [Bayerisches Ministerialblatt](https://www.verkuendung-bayern.de/baymbl/)
+
+## Materialquellen
+- [IQB Aufgabenpool](https://www.iqb.hu-berlin.de/de/schule/aufgaben/): Abiturprüfungsaufgaben aus dem länderübergreifenden Aufgabenpool
+- [ByCS Prüfungsarchiv](https://archiv.bycs.de) (nur mit Bycs-Zugang, teilweise Lehrerfreigabe erforderlich): Jahrgangsstufentests, Abituraufgaben, sonstige Prüfungen
 
 ## Weiteres
 - [schulferien.org](https://www.schulferien.org/deutschland/ical/): Download der Schulferien als Kalenderdatei (.ics) zum Import
