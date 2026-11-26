@@ -23,10 +23,11 @@ hero:
 - [Kreuzworträtselgenerator](https://www.schulraetsel.de/)
 
 ## Freistaat Bayern
-- [ISB Fachlehrpläne](https://www.lehrplanplus.bayern.de/schulart/gymnasium/inhalt/fachlehrplaene)
-- [Fächerplaner Oberstufe](https://www.faecherplaner.bayern.de/) (Konfiguration als Lesezeichen speicherbar)
+- [ISB Fachlehrpläne](https://www.lehrplanplus.bayern.de/)
 - [Rechtliche Grundlagen](https://www.km.bayern.de/recht/rechtliche-grundlagen): BaySchO, BGO (Linksammlung)
 - [Bayerisches Ministerialblatt](https://www.verkuendung-bayern.de/baymbl/)
+- [Fächerplaner Oberstufe](https://www.faecherplaner.bayern.de/) (Konfiguration als Lesezeichen speicherbar)
+- [Oberstufe Bayern](https://www.oberstufe.bayern.de/)
 
 ## Materialquellen
 - [IQB Aufgabenpool](https://www.iqb.hu-berlin.de/de/schule/aufgaben/): Abiturprüfungsaufgaben aus dem länderübergreifenden Aufgabenpool
@@ -42,4 +43,4 @@ hero:
 - [WebUntis](https://ak-gym-schwabach.webuntis.com/timetable/my-student)
 - [Microsoft Teams](https://teams.microsoft.com/)
 - [BayernCloud Schule](https://portal.bycs.de/)
-- [Lehrerseite](https://akg-sc.selfip.org/)
+- [AKG Intranet)](https://akg-sc.selfip.org/)(Lehrkräfte)
